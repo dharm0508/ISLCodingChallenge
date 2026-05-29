@@ -1,0 +1,3 @@
+com\example\isl\test\task\management\TaskManagementApplicationTests.class
+com\example\isl\test\task\management\controllerTest\TaskManagementControllerTest.class
+com\example\isl\test\task\management\serviceTest\TaskManagementServiceTest.class

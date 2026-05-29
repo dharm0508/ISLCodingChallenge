@@ -1,0 +1,10 @@
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\controller\TaskManagementController.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\exception\GlobalExceptionHandler.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\exception\TaskNotFoundException.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\model\Task.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\model\TaskRequestDTO.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\model\TaskStatus.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\repositories\TaskManagementRepository.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\service\TaskManagementService.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\service\TaskManagementServiceImpl.java
+D:\Repo\ISLCodingChallenge\task.management\src\main\java\com\example\isl\test\task\management\TaskManagementApplication.java

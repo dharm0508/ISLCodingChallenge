@@ -1,0 +1,10 @@
+com\example\isl\test\task\management\model\Task.class
+com\example\isl\test\task\management\exception\TaskNotFoundException.class
+com\example\isl\test\task\management\repositories\TaskManagementRepository.class
+com\example\isl\test\task\management\controller\TaskManagementController.class
+com\example\isl\test\task\management\service\TaskManagementService.class
+com\example\isl\test\task\management\model\TaskRequestDTO.class
+com\example\isl\test\task\management\exception\GlobalExceptionHandler.class
+com\example\isl\test\task\management\model\TaskStatus.class
+com\example\isl\test\task\management\service\TaskManagementServiceImpl.class
+com\example\isl\test\task\management\TaskManagementApplication.class
